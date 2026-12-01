@@ -1,0 +1,25 @@
+# Keep future exports small; existing formal JSON evidence stays tracked.
+__pycache__/
+*.py[cod]
+*.pth
+*.pth.tmp
+*.pt
+*.ckpt
+*.safetensors
+*.pid
+*.lock
+*.zip
+**/source/
+**/source_snapshot/
+**/launch_logs/
+**/*_oom_attempt*/
+**/Pancreas_6l_attempt*/
+**/training_metrics.csv
+**/validation_metrics.jsonl
+**/diagnostics.csv
+**/boundary_metrics.csv
+**/transfer_metrics.csv
+**/channel_scores.csv
+**/occlusion.csv
+**/log.txt
+*.log

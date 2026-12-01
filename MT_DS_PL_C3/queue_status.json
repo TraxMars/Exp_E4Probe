@@ -1,0 +1,11 @@
+{
+  "phase": "reported",
+  "counts": {
+    "pending": 0,
+    "running": 0,
+    "finished": 24,
+    "failed": 0
+  },
+  "finished_at": "2026-11-19T00:40:50+08:00",
+  "export_note": "Read-only terminal snapshot; full manifests and logs remain in the original workspace."
+}

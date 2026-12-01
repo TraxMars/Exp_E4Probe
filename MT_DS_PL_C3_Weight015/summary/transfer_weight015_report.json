@@ -1,0 +1,137 @@
+{
+  "status": "complete_verified",
+  "verified_at": "2026-11-25T10:42:33+08:00",
+  "finished_at": "2026-11-24T07:10:24+08:00",
+  "dataset": "Pancreas",
+  "probe_level": "e4",
+  "boundary_weight": 0.015,
+  "seeds": [
+    42
+  ],
+  "manifest": "Exp_E4Probe/MT_DS_PL_C3_Weight015/launch_logs/20261123_163604_684323.json",
+  "source_sha256": {
+    "code/boundary_probe.py": "9bdb6a2046e63cb717fbd885688c80da9a114a4aba3747d341da781a42faa1cc",
+    "code/boundary_transfer.py": "3fcbb3f61a5d27075ebd6856416a96579a69fe7a266530ab100e899e9895121b",
+    "code/data.py": "39ac62969876ad545044a20c86745b8793a680f332116bd58b7a6a09d81084d4",
+    "code/diagnostics.py": "7474ea6563b354f81f7746a0809a556fa966b9f40f18ec5f5552fbf6d385df32",
+    "code/evaluate.py": "43a339a30756519a1a35e9d8e38310f30f82d7411c44d442441cbbba9c9b9749",
+    "code/networks/__init__.py": "85c7cedba3b4be93ff6b7f172a17c2bbc251de3477dcbd6dfadc7892eae3c946",
+    "code/networks/vnet_ds.py": "bc206d48a0b9d5e78ab3b64df8557b41a8493165ca59b94643f4e0ca64f1d53d",
+    "code/objectives.py": "a0e66a9ceaa4dcc71e86c38120438a88bf0356b3c578c3cf5665c67d3c1f5dfb",
+    "code/provenance.py": "67c743717e6e06cce02f578648f00816d151d578b0ba18b4fbdf759f30201cce",
+    "code/test.py": "e1ac5ea472893e39d0620def62c918877262e138674bc264da6507d2333ef378",
+    "code/train.py": "a9d563485ecb960be925e46eebc0df434fc03b4afa2f520ebd7fc825b83f1144",
+    "scripts/launch_transfer.py": "1c804cf48aafb8fb009529f9746d3397de3c1e50c0e12ee45c3708af9f461373",
+    "scripts/report.py": "2c8eb86ccda8f7618c7d07d2febad3972b8bf4af6cb2498a5e8236c290922ae6",
+    "scripts/report_transfer.py": "94efc75fe13a4282e68b2c5105b7233eb9d125d6aaff784844e2a2c29548348b",
+    "README.md": "cb6b56dfe275198882e235709b6192cd59c30e2fd162f854b996071208be5b33",
+    "requirements.txt": "e3581b215fd844ad3b4ed5e38097c6a03b187b4ec482495682cd465426466091",
+    "BASE_SOURCE.json": "e1259d7972ade77d07a0407e153a7e7577b4b77c9fc79428b4febb30c716722c"
+  },
+  "runs": [
+    {
+      "mode": "sham",
+      "seed": 42,
+      "weight": 0.015,
+      "dice": 0.8081819894401594,
+      "hd95": 5.6660761290031045,
+      "asd": 1.7525696792240915,
+      "best_iteration": 14200,
+      "last5_validation_dice": 0.7904885959038721,
+      "iterations": 15000,
+      "validation_count": 72,
+      "attempt": 2,
+      "finished_at": "2026-11-24T05:19:37+08:00",
+      "output_dir": "Exp_E4Probe/MT_DS_PL_C3_Weight015/Results_transfer_weight_0p015/sham_e4/seed_42/Pancreas_6l",
+      "artifact_sha256": {
+        "config.json": "3a807cfb428403124d7c9fc98c840828220c469785d43b93b587027560ddc60d",
+        "best_metrics.json": "8728f2b78ea28e696970b52e772c2483c0e94205ddf9172393bf34b21a9508e1",
+        "test_metrics.json": "f6f26a24703cbb1648f08ed2515213437b74c3965958b8dc7bbe5ae30780e12f",
+        "training_metrics.csv": "c8ac564fbbf90d384ea486865f2e34035b7203410ed5165502793582fc8a13a5",
+        "validation_metrics.jsonl": "01ea9a5c4dc7cfc836c4efe16a9628455dcda656bf521b0edf56736df5a171d7",
+        "log.txt": "2fc3a95853b988331bf844bd18e2bed7964db8a048ebf568bd9e552d27742025"
+      },
+      "delta_vs_sham_pp": 0.0
+    },
+    {
+      "mode": "cbcd",
+      "seed": 42,
+      "weight": 0.015,
+      "dice": 0.8051413927526466,
+      "hd95": 8.8825930547988,
+      "asd": 2.035802212909639,
+      "best_iteration": 13400,
+      "last5_validation_dice": 0.7994281883426317,
+      "iterations": 15000,
+      "validation_count": 72,
+      "attempt": 4,
+      "finished_at": "2026-11-24T05:39:54+08:00",
+      "output_dir": "Exp_E4Probe/MT_DS_PL_C3_Weight015/Results_transfer_weight_0p015/cbcd_e4/seed_42/Pancreas_6l",
+      "artifact_sha256": {
+        "config.json": "a82b9d64a06b09ff40f1b29a0558c1e6dd690518de9c0665fbab003aaaf06f23",
+        "best_metrics.json": "462d0394983254e158a00aacb9ee24d6918e6c838e314a0489cef3cc07fdbcd2",
+        "test_metrics.json": "be39dde5f3e1fab83bbf28693a2e0f94734f67c6ccf242b9548a0741a14516f5",
+        "training_metrics.csv": "e8dd9a4c70e9ff05ec069f1960b659c517e6d3d47175d38d2ae1a139c9e0cf44",
+        "validation_metrics.jsonl": "ddbcb55dc6cec84b82924f67c0522ac6603980f5cf80c60e2aa3c691687e3639",
+        "log.txt": "589e2ec42f784204f91f5b86a74b8ab1be7ddd29cdca8d2d14ff10a8c48b894e"
+      },
+      "delta_vs_sham_pp": -0.30405966875127755
+    },
+    {
+      "mode": "random",
+      "seed": 42,
+      "weight": 0.015,
+      "dice": 0.8089290954509117,
+      "hd95": 6.311056919385694,
+      "asd": 1.5165299532693024,
+      "best_iteration": 9400,
+      "last5_validation_dice": 0.7911432526806182,
+      "iterations": 15000,
+      "validation_count": 72,
+      "attempt": 3,
+      "finished_at": "2026-11-24T05:54:22+08:00",
+      "output_dir": "Exp_E4Probe/MT_DS_PL_C3_Weight015/Results_transfer_weight_0p015/random_e4/seed_42/Pancreas_6l",
+      "artifact_sha256": {
+        "config.json": "4fcda31772e888f3a7701c589a9bd4fa8c0264805505950d00d9bc974eec6906",
+        "best_metrics.json": "f000f6e589e62996f995bdecdfaaa8fca6a90e0b622eebed1ee217cb69f7405c",
+        "test_metrics.json": "bcd47f42452808f48a23054948bade11fcb4c8a3a1cf0365ab5e80fbdb4ec5f3",
+        "training_metrics.csv": "3a4802823653fe07a65da73bfd7cd7867268a3af2309275e851214710d063945",
+        "validation_metrics.jsonl": "7f88b8b6ff136f70c4038b7f5d2d8549ac7ee4383953d7f505caea7a01cb95b9",
+        "log.txt": "3104c4c70fdc1db626877a8def10b16234ad9492ac86d6d7d7ab2fafe73d083a"
+      },
+      "delta_vs_sham_pp": 0.07471060107523408
+    },
+    {
+      "mode": "bottom",
+      "seed": 42,
+      "weight": 0.015,
+      "dice": 0.8076442254856971,
+      "hd95": 6.352224284631069,
+      "asd": 1.663463931321619,
+      "best_iteration": 11200,
+      "last5_validation_dice": 0.7906277021400916,
+      "iterations": 15000,
+      "validation_count": 72,
+      "attempt": 4,
+      "finished_at": "2026-11-24T07:10:24+08:00",
+      "output_dir": "Exp_E4Probe/MT_DS_PL_C3_Weight015/Results_transfer_weight_0p015/bottom_e4/seed_42/Pancreas_6l",
+      "artifact_sha256": {
+        "config.json": "f06cfca51adaf33ba6bd61107ea2acba8e8fb345b17c4cc02d59f6379aec57cb",
+        "best_metrics.json": "95e696977bcdddfad5d7b4564d783d02af30478bf9745dc1097bf622179bc02a",
+        "test_metrics.json": "9a66c81d90a8677c6cbfe10bcdf55d0a6b5fe13a6362ba6f535fd1130495955a",
+        "training_metrics.csv": "6d8b30056ef79392dd5c88af2d73c984a91d93d322ec2ed39a6593c0380b2838",
+        "validation_metrics.jsonl": "8dac5a0bac7b919736e52c5e57d0e52d509a9aff433f33c67a60bf89c96359e9",
+        "log.txt": "84be584bf3506af5ad91a491d08e565f4cbf1d5169c9ca09729281c508a262d8"
+      },
+      "delta_vs_sham_pp": -0.05377639544622559
+    }
+  ],
+  "cbcd_minus_sham_pp": -0.30405966875127755,
+  "cbcd_minus_random_pp": -0.37877026982651163,
+  "cbcd_minus_bottom_pp": -0.25028327330505196,
+  "limitations": [
+    "Single seed; no seed-level variability estimate or confirmatory multi-seed inference.",
+    "test.list used for both checkpoint selection and reported test metrics.",
+    "Earlier OOM attempts are archived and excluded from completed runs."
+  ]
+}

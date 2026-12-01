@@ -1,0 +1,1260 @@
+{
+  "export_date": "2026-12-01",
+  "kind": "lightweight research repository",
+  "file_count": 249,
+  "directory_count": 129,
+  "entry_count_including_directories": 378,
+  "total_bytes": 1597648,
+  "formal_runs": 52,
+  "configurations": 20,
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 424,
+      "sha256": "7cc00b7e9d1e9bcd24f18f5ef2c6ac07f17981c38f8dfeedc93ce30cd229a7b2"
+    },
+    {
+      "path": "C2_CBCD/README.md",
+      "bytes": 3374,
+      "sha256": "dbe538d965edea79c551a67d12c43403201058bb653c9546d9e2efec714f9864"
+    },
+    {
+      "path": "C2_CBCD/Results_offline/report.md",
+      "bytes": 2483,
+      "sha256": "8ce439e7936cc7d4e48222c8390cc9f6a19d83ecc161738f043f8921cec0df80"
+    },
+    {
+      "path": "C2_CBCD/Results_offline/summary.json",
+      "bytes": 3769,
+      "sha256": "dcb059fb6e212b3eb4adb9d13076ffee649f24844f4722d4840f1f935a722982"
+    },
+    {
+      "path": "C2_CBCD/code/channel_analysis.py",
+      "bytes": 4367,
+      "sha256": "fe96b13a2b9d8921f8a8ba988173cb63b17d70eff18dd50f618f438b06eac12d"
+    },
+    {
+      "path": "C2_CBCD/scripts/analyze.py",
+      "bytes": 16427,
+      "sha256": "8beaca0b439bdb72ceee15d84ea56d1140785d304d45a1f2cb3e231a337afab1"
+    },
+    {
+      "path": "C2_CBCD/tests/verify_analysis.py",
+      "bytes": 4562,
+      "sha256": "9eddd633f3777f8864d3307f8e0b4ac060dae732559e609a65638a7fbe27a09c"
+    },
+    {
+      "path": "MT_DS_PL_C1/CHANGES.md",
+      "bytes": 5678,
+      "sha256": "cfa5eb1f74157a28eef656ab8dd46da74d41d4a9df2ba80d7ca5ed73d1e89602"
+    },
+    {
+      "path": "MT_DS_PL_C1/README.md",
+      "bytes": 7540,
+      "sha256": "aa09f4282c4e5990d27abcb90eba7c51f9bc8e676fbab38d246509a71c578b4a"
+    },
+    {
+      "path": "MT_DS_PL_C1/Results_C1_E3/seed_1337/LA_8l/best_metrics.json",
+      "bytes": 4591,
+      "sha256": "2102be44e9e0ac59c48bceed785d81698d5c518bac182d8484b6c76231622ceb"
+    },
+    {
+      "path": "MT_DS_PL_C1/Results_C1_E3/seed_1337/LA_8l/config.json",
+      "bytes": 3145,
+      "sha256": "e2797e2e2868caaee70d27910b36e89f046cd4fdc6f12e33bfe9bd8e3b2c5884"
+    },
+    {
+      "path": "MT_DS_PL_C1/Results_C1_E3/seed_1337/LA_8l/test_metrics.json",
+      "bytes": 9512,
+      "sha256": "37707653f37fb4ccd39b4c2b7f383df33412f915743742330366cdc282649beb"
+    },
+    {
+      "path": "MT_DS_PL_C1/Results_C1_E3/seed_1337/Pancreas_6l/best_metrics.json",
+      "bytes": 4387,
+      "sha256": "55d7476696d395d4a4ad5e5526e825b0084bfe4836f41049229401c0f65df84d"
+    },
+    {
+      "path": "MT_DS_PL_C1/Results_C1_E3/seed_1337/Pancreas_6l/config.json",
+      "bytes": 1969,
+      "sha256": "839b5b24b0d551ef9cc98d6b6d138026c4dd5f8bf0f6603a596a9a111ffe2d1f"
+    },
+    {
+      "path": "MT_DS_PL_C1/Results_C1_E3/seed_1337/Pancreas_6l/test_metrics.json",
+      "bytes": 9073,
+      "sha256": "3b5647016828261fbdc5f55a21a07d6c6fb3c53ef6dfd197c2b5369b4d89324c"
+    },
+    {
+      "path": "MT_DS_PL_C1/Results_C1_E3/seed_42/LA_8l/best_metrics.json",
+      "bytes": 4580,
+      "sha256": "0468dab27912f76455fe71b5e62c7abeea7d2b1efb57b057f9d2b27a66136399"
+    },
+    {
+      "path": "MT_DS_PL_C1/Results_C1_E3/seed_42/LA_8l/config.json",
+      "bytes": 3141,
+      "sha256": "cd18822af2c23f1cb003dbe43d09443cf8567e6f52451bdd946cd34c61a3f66e"
+    },
+    {
+      "path": "MT_DS_PL_C1/Results_C1_E3/seed_42/LA_8l/test_metrics.json",
+      "bytes": 9485,
+      "sha256": "7280cab07e5cbbb97d7a6ff33e7180d93dee9e1cf5492dc97cb25286d56212da"
+    },
+    {
+      "path": "MT_DS_PL_C1/Results_C1_E3/seed_42/Pancreas_6l/best_metrics.json",
+      "bytes": 4402,
+      "sha256": "bc574baf78aaaa6711898825225f67348209656195ddc1609cba33e340f282f3"
+    },
+    {
+      "path": "MT_DS_PL_C1/Results_C1_E3/seed_42/Pancreas_6l/config.json",
+      "bytes": 1965,
+      "sha256": "673b27e9e621e04a5530e795bcaee199cd898ced9e083b4b255ce2862841b192"
+    },
+    {
+      "path": "MT_DS_PL_C1/Results_C1_E3/seed_42/Pancreas_6l/test_metrics.json",
+      "bytes": 9065,
+      "sha256": "d4932b0a66183771c3696daa8640141484de2ada8e97e2236bfcb04556ceab94"
+    },
+    {
+      "path": "MT_DS_PL_C1/Results_C1_E3/seed_500/LA_8l/best_metrics.json",
+      "bytes": 4608,
+      "sha256": "5917db72012647287af061de198ee57890086c7335d7c5c56a6e62896c1c38db"
+    },
+    {
+      "path": "MT_DS_PL_C1/Results_C1_E3/seed_500/LA_8l/config.json",
+      "bytes": 3143,
+      "sha256": "3306b41200e3caf3f1e8312b62419534261b1cffdd29dc4dafbc462615d857a2"
+    },
+    {
+      "path": "MT_DS_PL_C1/Results_C1_E3/seed_500/LA_8l/test_metrics.json",
+      "bytes": 9487,
+      "sha256": "7135e2e31b14ef8907b3e20d27f7b4e406f85fa7d2534726da4f2573d906307c"
+    },
+    {
+      "path": "MT_DS_PL_C1/Results_C1_E3/seed_500/Pancreas_6l/best_metrics.json",
+      "bytes": 4399,
+      "sha256": "353a0c14f54f866cb724caec1c8bf11ad43837130933bd1126890c16ce9192a2"
+    },
+    {
+      "path": "MT_DS_PL_C1/Results_C1_E3/seed_500/Pancreas_6l/config.json",
+      "bytes": 1967,
+      "sha256": "4b48fce56bffc9a9f296b2c2571466173dca17a85c974c6a26ba4b2e7b10b48f"
+    },
+    {
+      "path": "MT_DS_PL_C1/Results_C1_E3/seed_500/Pancreas_6l/test_metrics.json",
+      "bytes": 9096,
+      "sha256": "d5629a56ba29d7ee791c4f8d182683c01b362f7baeb96bd06e38d4ef7a0eb65d"
+    },
+    {
+      "path": "MT_DS_PL_C1/Results_C1_E4/seed_1337/LA_8l/best_metrics.json",
+      "bytes": 4656,
+      "sha256": "cd0f05d075aa47fe019b6762dd8a0a1035a500369e670df917975815352e4ca0"
+    },
+    {
+      "path": "MT_DS_PL_C1/Results_C1_E4/seed_1337/LA_8l/config.json",
+      "bytes": 3145,
+      "sha256": "4a0382e7d321d2b12688185596d7429c4c67b0ce224b6728286f61d2439b3450"
+    },
+    {
+      "path": "MT_DS_PL_C1/Results_C1_E4/seed_1337/LA_8l/test_metrics.json",
+      "bytes": 9588,
+      "sha256": "deddb998b9dd4c6901395f1b10accf554d85e291649bb238e4e1b37b4bac3ce6"
+    },
+    {
+      "path": "MT_DS_PL_C1/Results_C1_E4/seed_1337/Pancreas_6l/best_metrics.json",
+      "bytes": 4370,
+      "sha256": "69bf3d0dd3e2a3fd0e3b345f559c306e7c2b34592b344737aaba88b51bbcb898"
+    },
+    {
+      "path": "MT_DS_PL_C1/Results_C1_E4/seed_1337/Pancreas_6l/config.json",
+      "bytes": 1969,
+      "sha256": "e43a0552987cdf9bf41228d5feb210fe89f7164392542cdfaf6e45b98e74fcc7"
+    },
+    {
+      "path": "MT_DS_PL_C1/Results_C1_E4/seed_1337/Pancreas_6l/test_metrics.json",
+      "bytes": 9033,
+      "sha256": "8bab7822658e6a204b06880a98d06f53899c244555958257e3752911d244e3e7"
+    },
+    {
+      "path": "MT_DS_PL_C1/Results_C1_E4/seed_42/LA_8l/best_metrics.json",
+      "bytes": 4623,
+      "sha256": "cd734a9203e110b44a16eb133ccaa381dab68109ff736791be56ede5cc944752"
+    },
+    {
+      "path": "MT_DS_PL_C1/Results_C1_E4/seed_42/LA_8l/config.json",
+      "bytes": 3141,
+      "sha256": "92f781bbbe48d582011deaac9a1dfaed536f057db64ca3e30417d2cbe113c39a"
+    },
+    {
+      "path": "MT_DS_PL_C1/Results_C1_E4/seed_42/LA_8l/test_metrics.json",
+      "bytes": 9539,
+      "sha256": "75750d938f6494db9360fb9c24017efe7bd64d471f57f188524ea622f9567ed5"
+    },
+    {
+      "path": "MT_DS_PL_C1/Results_C1_E4/seed_42/Pancreas_6l/best_metrics.json",
+      "bytes": 4397,
+      "sha256": "96c2126d2e6770618d47df102ca7161101fd5c279f5013393850f58febdbe2ad"
+    },
+    {
+      "path": "MT_DS_PL_C1/Results_C1_E4/seed_42/Pancreas_6l/config.json",
+      "bytes": 1965,
+      "sha256": "6744740422e758737dd2988350294b3e9ff673d405b3efc052c5d91d7f8bfe28"
+    },
+    {
+      "path": "MT_DS_PL_C1/Results_C1_E4/seed_42/Pancreas_6l/test_metrics.json",
+      "bytes": 9074,
+      "sha256": "9f9090cc6b1ebc498cacc2d198dd2e5ed89354d713a79130d1c98714a3d3d0c1"
+    },
+    {
+      "path": "MT_DS_PL_C1/Results_C1_E4/seed_500/LA_8l/best_metrics.json",
+      "bytes": 4594,
+      "sha256": "9fe9fa91bd4aa54f29dbf244608d8f9769b02a0947da20c50517186efca6a8e1"
+    },
+    {
+      "path": "MT_DS_PL_C1/Results_C1_E4/seed_500/LA_8l/config.json",
+      "bytes": 3143,
+      "sha256": "46c6bfa8fab8b8a7e8e2414a72007cfb37622438b430f5c7c6803b3290039c55"
+    },
+    {
+      "path": "MT_DS_PL_C1/Results_C1_E4/seed_500/LA_8l/test_metrics.json",
+      "bytes": 9456,
+      "sha256": "a7e225e9c62bdf0e70cc8a47c4bf5d5d54b1fd5897fee473ddcb6421623bc60c"
+    },
+    {
+      "path": "MT_DS_PL_C1/Results_C1_E4/seed_500/Pancreas_6l/best_metrics.json",
+      "bytes": 4408,
+      "sha256": "f522e0e0e87cdec731b59c7254be7a30474fa270cc5c8f20b157dcfaa828d103"
+    },
+    {
+      "path": "MT_DS_PL_C1/Results_C1_E4/seed_500/Pancreas_6l/config.json",
+      "bytes": 1967,
+      "sha256": "d255161d3b71812e8aefd0f2e84e2639ecac62188641ab20ab885bcd5c9dd5f6"
+    },
+    {
+      "path": "MT_DS_PL_C1/Results_C1_E4/seed_500/Pancreas_6l/test_metrics.json",
+      "bytes": 9117,
+      "sha256": "f45a82189a8d749833312d407d3c8ffd992119b7b86b7c0ef23e6c9950f67c24"
+    },
+    {
+      "path": "MT_DS_PL_C1/code/boundary_probe.py",
+      "bytes": 3723,
+      "sha256": "9bdb6a2046e63cb717fbd885688c80da9a114a4aba3747d341da781a42faa1cc"
+    },
+    {
+      "path": "MT_DS_PL_C1/code/data.py",
+      "bytes": 5119,
+      "sha256": "39ac62969876ad545044a20c86745b8793a680f332116bd58b7a6a09d81084d4"
+    },
+    {
+      "path": "MT_DS_PL_C1/code/diagnostics.py",
+      "bytes": 5237,
+      "sha256": "7474ea6563b354f81f7746a0809a556fa966b9f40f18ec5f5552fbf6d385df32"
+    },
+    {
+      "path": "MT_DS_PL_C1/code/evaluate.py",
+      "bytes": 4442,
+      "sha256": "43a339a30756519a1a35e9d8e38310f30f82d7411c44d442441cbbba9c9b9749"
+    },
+    {
+      "path": "MT_DS_PL_C1/code/networks/__init__.py",
+      "bytes": 28,
+      "sha256": "85c7cedba3b4be93ff6b7f172a17c2bbc251de3477dcbd6dfadc7892eae3c946"
+    },
+    {
+      "path": "MT_DS_PL_C1/code/networks/vnet_ds.py",
+      "bytes": 3575,
+      "sha256": "4cd6ce4b404e188c3f21bd02456b0bf550ed302ae3b118fab35ae1b3340bee52"
+    },
+    {
+      "path": "MT_DS_PL_C1/code/objectives.py",
+      "bytes": 1648,
+      "sha256": "a0e66a9ceaa4dcc71e86c38120438a88bf0356b3c578c3cf5665c67d3c1f5dfb"
+    },
+    {
+      "path": "MT_DS_PL_C1/code/test.py",
+      "bytes": 2294,
+      "sha256": "e1ac5ea472893e39d0620def62c918877262e138674bc264da6507d2333ef378"
+    },
+    {
+      "path": "MT_DS_PL_C1/code/train.py",
+      "bytes": 18001,
+      "sha256": "e3966c5a2ea9d22f1d5d49fddb19444acd7be6b2d3e1366d3e56d2f73a93e7bf"
+    },
+    {
+      "path": "MT_DS_PL_C1/requirements.txt",
+      "bytes": 29,
+      "sha256": "e3581b215fd844ad3b4ed5e38097c6a03b187b4ec482495682cd465426466091"
+    },
+    {
+      "path": "MT_DS_PL_C1/scripts/launch.py",
+      "bytes": 5352,
+      "sha256": "af39fbb3b314a9b09616d7d7eec7c6d35966bf8aa59e97a7596f673eadedc02a"
+    },
+    {
+      "path": "MT_DS_PL_C1/scripts/report.py",
+      "bytes": 6891,
+      "sha256": "2c8eb86ccda8f7618c7d07d2febad3972b8bf4af6cb2498a5e8236c290922ae6"
+    },
+    {
+      "path": "MT_DS_PL_C1/tests/bench_loader.py",
+      "bytes": 4330,
+      "sha256": "294ceafbaffe305a7084f8dd1d7a7ebaa858449838046cde4056ebc718d8a67f"
+    },
+    {
+      "path": "MT_DS_PL_C1/tests/check_ce_nondeterminism.py",
+      "bytes": 1207,
+      "sha256": "d8d882fe6046fc2fe00f7fbd8ee6786f5be4a031b8b5b2554e5d579a5728dc66"
+    },
+    {
+      "path": "MT_DS_PL_C1/tests/compare_csv.py",
+      "bytes": 3217,
+      "sha256": "f5ad49a380dae761476a11fd57db39d0f950398be179cbc4a521927501963811"
+    },
+    {
+      "path": "MT_DS_PL_C1/tests/ducisc_reference.py",
+      "bytes": 12699,
+      "sha256": "61efa0fa4ddf81c7d29b4ab6693678b2e21302fe2c8b79c0cf139fcbd9be8c07"
+    },
+    {
+      "path": "MT_DS_PL_C1/tests/outputs/c1/acceptance.txt",
+      "bytes": 3635,
+      "sha256": "162e367d836d63e691dfb342b32e45ab192a805e2c16f41798d0ec0958510719"
+    },
+    {
+      "path": "MT_DS_PL_C1/tests/verify_core.py",
+      "bytes": 4786,
+      "sha256": "d625c54e1690b80658e210a450fc9d3dd84f03a74d605a23b19ea9f1e522bbe2"
+    },
+    {
+      "path": "MT_DS_PL_C1/tests/verify_ducisc_test.py",
+      "bytes": 7774,
+      "sha256": "b7a8ab21781c9f4e3f675ed416a8bdee8d7f4dbad45a924e8af13638dcb5bc5f"
+    },
+    {
+      "path": "MT_DS_PL_C1/tests/verify_pl.py",
+      "bytes": 10807,
+      "sha256": "9282b794e8ecbdd023bb4029e71f5c4b2bdf232acc6711469c643847225cc77b"
+    },
+    {
+      "path": "MT_DS_PL_C1/实验日志/2026-11-12.md",
+      "bytes": 34265,
+      "sha256": "67b1d640cf6f29adcd07d4f0fdfb69dbdf961d7ed3c62770909547c915dfd0ec"
+    },
+    {
+      "path": "MT_DS_PL_C1_WeightSweep/README.md",
+      "bytes": 3610,
+      "sha256": "29c0bcec258a29caa603806d5aad5f98a9d4220f97c564686c8729dd33a607bf"
+    },
+    {
+      "path": "MT_DS_PL_C1_WeightSweep/Results_weight_sweep/weight_0p015/seed_1337/Pancreas_6l/best_metrics.json",
+      "bytes": 4385,
+      "sha256": "14bb79fe4dc760cbe9d6c1132e07aedbc75d60307b67ba6009df6b0159bb0860"
+    },
+    {
+      "path": "MT_DS_PL_C1_WeightSweep/Results_weight_sweep/weight_0p015/seed_1337/Pancreas_6l/config.json",
+      "bytes": 2002,
+      "sha256": "358ac79541cfa0c9ddc66baaef8c7bd77680e34575ddee0f0f27d82dd5ae4849"
+    },
+    {
+      "path": "MT_DS_PL_C1_WeightSweep/Results_weight_sweep/weight_0p015/seed_1337/Pancreas_6l/test_metrics.json",
+      "bytes": 9064,
+      "sha256": "f4f1b9c42447add0ddfa9766bb366c9fb3a9688d0e610362bcf35937a5da1837"
+    },
+    {
+      "path": "MT_DS_PL_C1_WeightSweep/Results_weight_sweep/weight_0p015/seed_42/Pancreas_6l/best_metrics.json",
+      "bytes": 4372,
+      "sha256": "8e4a563fc542f3b337f94c249a1273ed9f84a454aa927eecc20035828af51ab0"
+    },
+    {
+      "path": "MT_DS_PL_C1_WeightSweep/Results_weight_sweep/weight_0p015/seed_42/Pancreas_6l/config.json",
+      "bytes": 1998,
+      "sha256": "5e85b53b0ee0e158a972863b0bdcdc05b46d37ae78d4a256618a69a0e5cd3735"
+    },
+    {
+      "path": "MT_DS_PL_C1_WeightSweep/Results_weight_sweep/weight_0p015/seed_42/Pancreas_6l/test_metrics.json",
+      "bytes": 9044,
+      "sha256": "56d5434c0c3bbea014558bb4ce0aa5bcccfc258d2f9762f5b2eac7c0c208c747"
+    },
+    {
+      "path": "MT_DS_PL_C1_WeightSweep/Results_weight_sweep/weight_0p015/seed_500/Pancreas_6l/best_metrics.json",
+      "bytes": 4368,
+      "sha256": "9d1292cf110bf3ffbfb21f965fb9f0da1c5a82564c51839dc920406b1ecbf96e"
+    },
+    {
+      "path": "MT_DS_PL_C1_WeightSweep/Results_weight_sweep/weight_0p015/seed_500/Pancreas_6l/config.json",
+      "bytes": 2000,
+      "sha256": "2147d900dc2d111161a63c463528340cc7f022224a01f3004e01799793973aac"
+    },
+    {
+      "path": "MT_DS_PL_C1_WeightSweep/Results_weight_sweep/weight_0p015/seed_500/Pancreas_6l/test_metrics.json",
+      "bytes": 9043,
+      "sha256": "f7cf66ba7278eb86022033ff98f0a4958cc3832f6a52199cfc0ed4cf1f3d8994"
+    },
+    {
+      "path": "MT_DS_PL_C1_WeightSweep/Results_weight_sweep/weight_0p060/seed_1337/Pancreas_6l/best_metrics.json",
+      "bytes": 4386,
+      "sha256": "ffce2d6fe7c1ab1cd275cd43d02f2f76cc06762ece92280f220647b9a66483d1"
+    },
+    {
+      "path": "MT_DS_PL_C1_WeightSweep/Results_weight_sweep/weight_0p060/seed_1337/Pancreas_6l/config.json",
+      "bytes": 2001,
+      "sha256": "ade4ed55246d840c29af4b054569983c9fa0aa935327fdfc37f503aea5bfd80d"
+    },
+    {
+      "path": "MT_DS_PL_C1_WeightSweep/Results_weight_sweep/weight_0p060/seed_1337/Pancreas_6l/test_metrics.json",
+      "bytes": 9059,
+      "sha256": "9f70a68e10efddada78c9300792f322cf3a6934f66095fe622ea38c82f57d08b"
+    },
+    {
+      "path": "MT_DS_PL_C1_WeightSweep/Results_weight_sweep/weight_0p060/seed_42/Pancreas_6l/best_metrics.json",
+      "bytes": 4413,
+      "sha256": "076e13b406967e005c04353876601a8972792a9fa575df9af436b608342a0982"
+    },
+    {
+      "path": "MT_DS_PL_C1_WeightSweep/Results_weight_sweep/weight_0p060/seed_42/Pancreas_6l/config.json",
+      "bytes": 1997,
+      "sha256": "c219aed36a1552ecf0dc3f0b5400056113dbe8e493387001c6b72295693cbee5"
+    },
+    {
+      "path": "MT_DS_PL_C1_WeightSweep/Results_weight_sweep/weight_0p060/seed_42/Pancreas_6l/test_metrics.json",
+      "bytes": 9123,
+      "sha256": "1ee2bc835617d0c32a7e88547a5133fa0cc515aaf5ac9d15a503a3460a4d0e76"
+    },
+    {
+      "path": "MT_DS_PL_C1_WeightSweep/Results_weight_sweep/weight_0p060/seed_500/Pancreas_6l/best_metrics.json",
+      "bytes": 4369,
+      "sha256": "9d2756faec699ad9297fbc45cc40ff5de81bca7cd92fe082831e3766d371e33f"
+    },
+    {
+      "path": "MT_DS_PL_C1_WeightSweep/Results_weight_sweep/weight_0p060/seed_500/Pancreas_6l/config.json",
+      "bytes": 1999,
+      "sha256": "82eba2b37f567f664c445473b0fccced51536b5143f4764d41183b1d555f7d4d"
+    },
+    {
+      "path": "MT_DS_PL_C1_WeightSweep/Results_weight_sweep/weight_0p060/seed_500/Pancreas_6l/test_metrics.json",
+      "bytes": 9043,
+      "sha256": "f861f600f93cecf1aa854138dc0b2167ae44b653401ec89b9d4d60b3e606c12f"
+    },
+    {
+      "path": "MT_DS_PL_C1_WeightSweep/continue_weight_sweep.py",
+      "bytes": 11853,
+      "sha256": "2fc90ed07e273f9d6b297a6e37670db6794f8f79afeb1de7b7fb24b17fc1acc2"
+    },
+    {
+      "path": "MT_DS_PL_C1_WeightSweep/queue_status.json",
+      "bytes": 269,
+      "sha256": "474807f625fb203ad4be407b583793c4feda9268895a4b748ca202b11ee82ac5"
+    },
+    {
+      "path": "MT_DS_PL_C1_WeightSweep/schedule_weight_sweep.py",
+      "bytes": 23033,
+      "sha256": "c0aff06db14efd6fee2901e5f03ab0c5f8c68d0f5b54c48c61d2900cfb621c55"
+    },
+    {
+      "path": "MT_DS_PL_C1_WeightSweep/summary/weight_sweep_report.json",
+      "bytes": 2518,
+      "sha256": "6c06c84b6bc5b5398529e9520a05fe7ccf8c3c2e56a386d945637a10162e26ff"
+    },
+    {
+      "path": "MT_DS_PL_C1_WeightSweep/summary/weight_sweep_report.md",
+      "bytes": 1823,
+      "sha256": "17e74b1c042f1064ccc4da088199381df5c5228d2509e6731077664b916906f5"
+    },
+    {
+      "path": "MT_DS_PL_C3/BASE_SOURCE.json",
+      "bytes": 1006,
+      "sha256": "e1259d7972ade77d07a0407e153a7e7577b4b77c9fc79428b4febb30c716722c"
+    },
+    {
+      "path": "MT_DS_PL_C3/README.md",
+      "bytes": 4284,
+      "sha256": "cb6b56dfe275198882e235709b6192cd59c30e2fd162f854b996071208be5b33"
+    },
+    {
+      "path": "MT_DS_PL_C3/Results_transfer/bottom_e4/seed_1337/LA_8l/best_metrics.json",
+      "bytes": 4648,
+      "sha256": "4e4b7ba97664d07dc889e022b7fbf7b29283a6975fd9e4103a221385d42fba07"
+    },
+    {
+      "path": "MT_DS_PL_C3/Results_transfer/bottom_e4/seed_1337/LA_8l/config.json",
+      "bytes": 4955,
+      "sha256": "ab48124665760b678579deec97fca1ea1fa497c798e0218375337f0954264dac"
+    },
+    {
+      "path": "MT_DS_PL_C3/Results_transfer/bottom_e4/seed_1337/LA_8l/test_metrics.json",
+      "bytes": 9567,
+      "sha256": "a77676e8cbb517269f4cdaa0bfb759a8007d44ee7014baebf41d4af34e1777b6"
+    },
+    {
+      "path": "MT_DS_PL_C3/Results_transfer/bottom_e4/seed_1337/Pancreas_6l/best_metrics.json",
+      "bytes": 4390,
+      "sha256": "f89d05567bf1742a073dda39311599c98e06d22178ac05a19143434c1b9fbdd1"
+    },
+    {
+      "path": "MT_DS_PL_C3/Results_transfer/bottom_e4/seed_1337/Pancreas_6l/config.json",
+      "bytes": 3779,
+      "sha256": "99961d6c085b7541c8631fd2aaf07180ef15bcaad9d32d7da171f892e6c98f8f"
+    },
+    {
+      "path": "MT_DS_PL_C3/Results_transfer/bottom_e4/seed_1337/Pancreas_6l/test_metrics.json",
+      "bytes": 9055,
+      "sha256": "8c7e596ad8ef4fa39789f50bf097b3f9d70f9ef382408a9aefd94fba1cd42865"
+    },
+    {
+      "path": "MT_DS_PL_C3/Results_transfer/bottom_e4/seed_42/LA_8l/best_metrics.json",
+      "bytes": 4585,
+      "sha256": "2feb508d79377a45dc4c77224a72723e3a7d012bbf30b36c94911a9c37dc4461"
+    },
+    {
+      "path": "MT_DS_PL_C3/Results_transfer/bottom_e4/seed_42/LA_8l/config.json",
+      "bytes": 4951,
+      "sha256": "13923ab91ba26021d68855c0e669900b21bfe9a049a64a0a16d02c2d72e17d1a"
+    },
+    {
+      "path": "MT_DS_PL_C3/Results_transfer/bottom_e4/seed_42/LA_8l/test_metrics.json",
+      "bytes": 9491,
+      "sha256": "67bb973222f12d81c986ca4bcceb2bef4486e8e95f2c5efe7a05ccfa80240da3"
+    },
+    {
+      "path": "MT_DS_PL_C3/Results_transfer/bottom_e4/seed_42/Pancreas_6l/best_metrics.json",
+      "bytes": 4412,
+      "sha256": "b7c5b959e48bfe4a0d6209e271bff10c0f23f1a67c083b4b6dd0fa7898d07941"
+    },
+    {
+      "path": "MT_DS_PL_C3/Results_transfer/bottom_e4/seed_42/Pancreas_6l/config.json",
+      "bytes": 3775,
+      "sha256": "d4af81625572828c8163c25ca71360d8861194748732f7b7bcbfbd285504477e"
+    },
+    {
+      "path": "MT_DS_PL_C3/Results_transfer/bottom_e4/seed_42/Pancreas_6l/test_metrics.json",
+      "bytes": 9115,
+      "sha256": "77617f9a49323c0a8397425034492230394a8218ddee1f45762bac785ba5c5b8"
+    },
+    {
+      "path": "MT_DS_PL_C3/Results_transfer/bottom_e4/seed_500/LA_8l/best_metrics.json",
+      "bytes": 4624,
+      "sha256": "96bd9f14a801358a2b614afa82359ccdf78b091c849a0324714c7bfc78a14aeb"
+    },
+    {
+      "path": "MT_DS_PL_C3/Results_transfer/bottom_e4/seed_500/LA_8l/config.json",
+      "bytes": 4953,
+      "sha256": "60ad3904a461edb18966e6c5805819ee2bce3794108adc2a3e75acb8edb9e681"
+    },
+    {
+      "path": "MT_DS_PL_C3/Results_transfer/bottom_e4/seed_500/LA_8l/test_metrics.json",
+      "bytes": 9530,
+      "sha256": "ab76ab424b2e41281c29478143b4fd9a968a721b05dc728c533b8b3ba8422fe0"
+    },
+    {
+      "path": "MT_DS_PL_C3/Results_transfer/bottom_e4/seed_500/Pancreas_6l/best_metrics.json",
+      "bytes": 4393,
+      "sha256": "6adabb604e5a371b5a012ae9a7a8e10cd6d21fed2cb8872174fe8aaa40bae4b3"
+    },
+    {
+      "path": "MT_DS_PL_C3/Results_transfer/bottom_e4/seed_500/Pancreas_6l/config.json",
+      "bytes": 3777,
+      "sha256": "5d278955e4ba30053a7fb2da28b29cd7201eae6fb34e159f204dc93b2f924e50"
+    },
+    {
+      "path": "MT_DS_PL_C3/Results_transfer/bottom_e4/seed_500/Pancreas_6l/test_metrics.json",
+      "bytes": 9080,
+      "sha256": "344ee1b2be236b22d0f9bfc4dfd29ad10d69651c2941914773942194e69d5723"
+    },
+    {
+      "path": "MT_DS_PL_C3/Results_transfer/cbcd_e4/seed_1337/LA_8l/best_metrics.json",
+      "bytes": 4598,
+      "sha256": "6a068c2e36f8e8bd4b74522ad6ddcc6e760f7740b9bfab1ffd925a2085779852"
+    },
+    {
+      "path": "MT_DS_PL_C3/Results_transfer/cbcd_e4/seed_1337/LA_8l/config.json",
+      "bytes": 4951,
+      "sha256": "d0b99987be589df09fba445e615eda02ee4596c76f1ce366b982fdae342e60b5"
+    },
+    {
+      "path": "MT_DS_PL_C3/Results_transfer/cbcd_e4/seed_1337/LA_8l/test_metrics.json",
+      "bytes": 9522,
+      "sha256": "f98aa6cd23c34df0cbeabebc2effafa844c1a6a561f6c9308455dade57d57f33"
+    },
+    {
+      "path": "MT_DS_PL_C3/Results_transfer/cbcd_e4/seed_1337/Pancreas_6l/best_metrics.json",
+      "bytes": 4363,
+      "sha256": "d261dcdd99be0a53f6f95af02adf01df5943dc0bec9c3b067d922a2b84f525bb"
+    },
+    {
+      "path": "MT_DS_PL_C3/Results_transfer/cbcd_e4/seed_1337/Pancreas_6l/config.json",
+      "bytes": 3775,
+      "sha256": "08d46a228e7c7f5abd41cb993f9f7db26dd43288965446b61b4be631f748ae71"
+    },
+    {
+      "path": "MT_DS_PL_C3/Results_transfer/cbcd_e4/seed_1337/Pancreas_6l/test_metrics.json",
+      "bytes": 9016,
+      "sha256": "64d0756e26952407014ed40342cf14eb86598a66dc900d140128b7cb365e44bb"
+    },
+    {
+      "path": "MT_DS_PL_C3/Results_transfer/cbcd_e4/seed_42/LA_8l/best_metrics.json",
+      "bytes": 4613,
+      "sha256": "f28e8b3a9960c9b74f03dfd1902d196fcaddd2af2b0be447526abfad488bc44b"
+    },
+    {
+      "path": "MT_DS_PL_C3/Results_transfer/cbcd_e4/seed_42/LA_8l/config.json",
+      "bytes": 4947,
+      "sha256": "a2bf1de374dc49c730e6b5605b0aeb331fc458a9e422d89c4e8f1657c48b7e88"
+    },
+    {
+      "path": "MT_DS_PL_C3/Results_transfer/cbcd_e4/seed_42/LA_8l/test_metrics.json",
+      "bytes": 9518,
+      "sha256": "e9ef805bba6787129adebf82f8466db6e13fdd5d4d7d34c6fb690e924c0d1169"
+    },
+    {
+      "path": "MT_DS_PL_C3/Results_transfer/cbcd_e4/seed_42/Pancreas_6l/best_metrics.json",
+      "bytes": 4386,
+      "sha256": "c4714e99b30b590ff34a134af6caeb89778785557fb92bb1bc75b6a1ac295d96"
+    },
+    {
+      "path": "MT_DS_PL_C3/Results_transfer/cbcd_e4/seed_42/Pancreas_6l/config.json",
+      "bytes": 3771,
+      "sha256": "456c426edbaa14ba9de23027eae53860c404fa390dd39008cd611f18469c981e"
+    },
+    {
+      "path": "MT_DS_PL_C3/Results_transfer/cbcd_e4/seed_42/Pancreas_6l/test_metrics.json",
+      "bytes": 9069,
+      "sha256": "4d3cf6c5b136e113e2e6d556dcb89e3327e3ecc8730d8a07ce2edc9063681ed6"
+    },
+    {
+      "path": "MT_DS_PL_C3/Results_transfer/cbcd_e4/seed_500/LA_8l/best_metrics.json",
+      "bytes": 4624,
+      "sha256": "4c04f81758a43c2be1980fdeeea33ab1f857276fe2d561cca19b7ae0bf2c6c43"
+    },
+    {
+      "path": "MT_DS_PL_C3/Results_transfer/cbcd_e4/seed_500/LA_8l/config.json",
+      "bytes": 4949,
+      "sha256": "fd56a179d52534ea3f63aaab33a8e1154396cb87a4ca19028456ad030fe583d4"
+    },
+    {
+      "path": "MT_DS_PL_C3/Results_transfer/cbcd_e4/seed_500/LA_8l/test_metrics.json",
+      "bytes": 9543,
+      "sha256": "f276e6750ecba0c88e6cadcd722ccc0b3f57073fbd76bfdb87b1846d499a42c1"
+    },
+    {
+      "path": "MT_DS_PL_C3/Results_transfer/cbcd_e4/seed_500/Pancreas_6l/best_metrics.json",
+      "bytes": 4389,
+      "sha256": "b54d75170d2d707b56887d1fabf6faacce3bd65d03fbe7b362d310de372401af"
+    },
+    {
+      "path": "MT_DS_PL_C3/Results_transfer/cbcd_e4/seed_500/Pancreas_6l/config.json",
+      "bytes": 3773,
+      "sha256": "59c33358f5c7ae87b56d9250a5977acc7c525b83640429bae41480b82016b086"
+    },
+    {
+      "path": "MT_DS_PL_C3/Results_transfer/cbcd_e4/seed_500/Pancreas_6l/test_metrics.json",
+      "bytes": 9085,
+      "sha256": "210fe099f787b56a4406bdc031ea3c84f9a7579399e73932a5428367fc5ff1ee"
+    },
+    {
+      "path": "MT_DS_PL_C3/Results_transfer/random_e4/seed_1337/LA_8l/best_metrics.json",
+      "bytes": 4641,
+      "sha256": "eb01f6754cd153bfafba7a65fd6656532bfc63b28d9e3dabfef992195513a144"
+    },
+    {
+      "path": "MT_DS_PL_C3/Results_transfer/random_e4/seed_1337/LA_8l/config.json",
+      "bytes": 4955,
+      "sha256": "91e4e84dcf2657baa883c4f4cf608927119f1108dd06a66ac2abd17938bf6e4a"
+    },
+    {
+      "path": "MT_DS_PL_C3/Results_transfer/random_e4/seed_1337/LA_8l/test_metrics.json",
+      "bytes": 9563,
+      "sha256": "30b2c89e3615c60841b89747023d975f8e6924f5278ac88311beaf0cd1aff511"
+    },
+    {
+      "path": "MT_DS_PL_C3/Results_transfer/random_e4/seed_1337/Pancreas_6l/best_metrics.json",
+      "bytes": 4399,
+      "sha256": "fb59887606b2a781ca0e9cf8a7eb93dcc2796edcd0fdc7abf561fed44074a1f4"
+    },
+    {
+      "path": "MT_DS_PL_C3/Results_transfer/random_e4/seed_1337/Pancreas_6l/config.json",
+      "bytes": 3779,
+      "sha256": "663e8b42561a79b9eaf852ac3fac152d192f495194da5751db5da0ba154baf6b"
+    },
+    {
+      "path": "MT_DS_PL_C3/Results_transfer/random_e4/seed_1337/Pancreas_6l/test_metrics.json",
+      "bytes": 9095,
+      "sha256": "4e1a094c5849cb04b78a1017043609a8e9b750d57d9955832c6cc1455581f42b"
+    },
+    {
+      "path": "MT_DS_PL_C3/Results_transfer/random_e4/seed_42/LA_8l/best_metrics.json",
+      "bytes": 4642,
+      "sha256": "7824b45b015206318f9ab69886bb51ec646fe11e8ec4a10e7ee7ad3ed10b7d7e"
+    },
+    {
+      "path": "MT_DS_PL_C3/Results_transfer/random_e4/seed_42/LA_8l/config.json",
+      "bytes": 4951,
+      "sha256": "4006aa7f43498ce9906a414f0c5a732cf78cc37e80b39d16b067a95f5415a81b"
+    },
+    {
+      "path": "MT_DS_PL_C3/Results_transfer/random_e4/seed_42/LA_8l/test_metrics.json",
+      "bytes": 9552,
+      "sha256": "8a311e70257d9107010d6a84b098f296fd3e585407c874323ba02f96dec3e868"
+    },
+    {
+      "path": "MT_DS_PL_C3/Results_transfer/random_e4/seed_42/Pancreas_6l/best_metrics.json",
+      "bytes": 4418,
+      "sha256": "eff7e8528596b05a5f0f1a1f7e38aa8bd898a0fb4009712bfd6c295104cb84a1"
+    },
+    {
+      "path": "MT_DS_PL_C3/Results_transfer/random_e4/seed_42/Pancreas_6l/config.json",
+      "bytes": 3775,
+      "sha256": "4094fd80e63549ebb9dae8e3a87d55d53b6b744df22c0a7cd9f81bbfee0f9b90"
+    },
+    {
+      "path": "MT_DS_PL_C3/Results_transfer/random_e4/seed_42/Pancreas_6l/test_metrics.json",
+      "bytes": 9115,
+      "sha256": "7388f6413a9e2fc24b92bb841baff77e316e08cccd409c1ff4bae858dcf95293"
+    },
+    {
+      "path": "MT_DS_PL_C3/Results_transfer/random_e4/seed_500/LA_8l/best_metrics.json",
+      "bytes": 4595,
+      "sha256": "6c51b038233688aa29182ff6454fcfb663b33af7f2ccdc81e31bc8df3bce0eba"
+    },
+    {
+      "path": "MT_DS_PL_C3/Results_transfer/random_e4/seed_500/LA_8l/config.json",
+      "bytes": 4953,
+      "sha256": "09344e33b5b1e48708c6d0fb27e109b8ce405777ef6233df918ff21ae686d1a9"
+    },
+    {
+      "path": "MT_DS_PL_C3/Results_transfer/random_e4/seed_500/LA_8l/test_metrics.json",
+      "bytes": 9487,
+      "sha256": "234c273448c0bd7fe78720786fa3cac642597db49a793f676c42e895ba07f8e3"
+    },
+    {
+      "path": "MT_DS_PL_C3/Results_transfer/random_e4/seed_500/Pancreas_6l/best_metrics.json",
+      "bytes": 4395,
+      "sha256": "bb9f42792216bbe31c216d42207f27286b856582c4be073300faeeff84fa9c66"
+    },
+    {
+      "path": "MT_DS_PL_C3/Results_transfer/random_e4/seed_500/Pancreas_6l/config.json",
+      "bytes": 3777,
+      "sha256": "b945ad3b9a973dd99ca837fc78e3825f09120d655f2a00548127ce66448891e8"
+    },
+    {
+      "path": "MT_DS_PL_C3/Results_transfer/random_e4/seed_500/Pancreas_6l/test_metrics.json",
+      "bytes": 9090,
+      "sha256": "adcc024a1630fcd12963a8b431157f91b5d3d1a6b66719d51af94e0b82cadced"
+    },
+    {
+      "path": "MT_DS_PL_C3/Results_transfer/sham_e4/seed_1337/LA_8l/best_metrics.json",
+      "bytes": 4603,
+      "sha256": "bafcb2319a7d5c06a0f31942975c4daf515fa53a43d17ea678177eee3249f30b"
+    },
+    {
+      "path": "MT_DS_PL_C3/Results_transfer/sham_e4/seed_1337/LA_8l/config.json",
+      "bytes": 4951,
+      "sha256": "c26e9163942c60743080fa5abe5b07032a65ba4001786175c6d40c8b26c7f432"
+    },
+    {
+      "path": "MT_DS_PL_C3/Results_transfer/sham_e4/seed_1337/LA_8l/test_metrics.json",
+      "bytes": 9507,
+      "sha256": "5d4e1bcb3994d9198957b9e27d064a26d94faf8c710c2f1dd79abaf8a42ecaaa"
+    },
+    {
+      "path": "MT_DS_PL_C3/Results_transfer/sham_e4/seed_1337/Pancreas_6l/best_metrics.json",
+      "bytes": 4385,
+      "sha256": "f4cc05b034b70e579c49582a457c1b811c63ef76001cff5b083d4c6941986caa"
+    },
+    {
+      "path": "MT_DS_PL_C3/Results_transfer/sham_e4/seed_1337/Pancreas_6l/config.json",
+      "bytes": 3775,
+      "sha256": "b5fe71d6c23dc0d29ba7646c68e8e94bf572629b851683e8275e001083b87193"
+    },
+    {
+      "path": "MT_DS_PL_C3/Results_transfer/sham_e4/seed_1337/Pancreas_6l/test_metrics.json",
+      "bytes": 9080,
+      "sha256": "b2ca97ed55a1d227414d774e0de0ee356eb3cf17cb1238429304ef3e1f8fc3f3"
+    },
+    {
+      "path": "MT_DS_PL_C3/Results_transfer/sham_e4/seed_42/LA_8l/best_metrics.json",
+      "bytes": 4604,
+      "sha256": "9df14ef879bba36972f6841c4f31c0df229f83b05894153bf91d192b72fcd05b"
+    },
+    {
+      "path": "MT_DS_PL_C3/Results_transfer/sham_e4/seed_42/LA_8l/config.json",
+      "bytes": 4947,
+      "sha256": "2dca9dc0a97bc637f3c93d9b316669d856df2fc1b7ed839eddfaf7eff749d881"
+    },
+    {
+      "path": "MT_DS_PL_C3/Results_transfer/sham_e4/seed_42/LA_8l/test_metrics.json",
+      "bytes": 9509,
+      "sha256": "3c594dcaaf36f45c3f53be47159d1f613c90ddaff383432cafff8fea8dd418a1"
+    },
+    {
+      "path": "MT_DS_PL_C3/Results_transfer/sham_e4/seed_42/Pancreas_6l/best_metrics.json",
+      "bytes": 4401,
+      "sha256": "df54fcdbbc263beda4621f293d83f17ceccaad3b5b9e7ab61def80bb1cc593a3"
+    },
+    {
+      "path": "MT_DS_PL_C3/Results_transfer/sham_e4/seed_42/Pancreas_6l/config.json",
+      "bytes": 3771,
+      "sha256": "60d5a946ec8b66edf0904cc3690506252c9a3bcc179778850b824c97fd3a7361"
+    },
+    {
+      "path": "MT_DS_PL_C3/Results_transfer/sham_e4/seed_42/Pancreas_6l/test_metrics.json",
+      "bytes": 9096,
+      "sha256": "b2c504d26e9df185fafae204a178c133e1f5d0be1b1534e3f25f4677c6399329"
+    },
+    {
+      "path": "MT_DS_PL_C3/Results_transfer/sham_e4/seed_500/LA_8l/best_metrics.json",
+      "bytes": 4629,
+      "sha256": "05f043c3d0a90afada3702f6512303f9dc86f7ddb8604bf324df627adebba0e9"
+    },
+    {
+      "path": "MT_DS_PL_C3/Results_transfer/sham_e4/seed_500/LA_8l/config.json",
+      "bytes": 4949,
+      "sha256": "97f2dd03320746d922902b76c519d980690f0b867b9c29a9082f06b17e889687"
+    },
+    {
+      "path": "MT_DS_PL_C3/Results_transfer/sham_e4/seed_500/LA_8l/test_metrics.json",
+      "bytes": 9529,
+      "sha256": "5374c6dc9208e978cdc5fd26854fa87141cfd7541f1d46a6f96730c463320948"
+    },
+    {
+      "path": "MT_DS_PL_C3/Results_transfer/sham_e4/seed_500/Pancreas_6l/best_metrics.json",
+      "bytes": 4380,
+      "sha256": "61569485e3a85df50178dd166a74bdadff121d19901fb8fca3ca9703d6f3eb4f"
+    },
+    {
+      "path": "MT_DS_PL_C3/Results_transfer/sham_e4/seed_500/Pancreas_6l/config.json",
+      "bytes": 3773,
+      "sha256": "cd96f3399cf04d21056e8f235329130c28995f6780d50d289a18a8b0f8cf94be"
+    },
+    {
+      "path": "MT_DS_PL_C3/Results_transfer/sham_e4/seed_500/Pancreas_6l/test_metrics.json",
+      "bytes": 9056,
+      "sha256": "6078575a52b21a9bbc21e35ec2666a40ca94d9bbe73add42d1c020268914ec23"
+    },
+    {
+      "path": "MT_DS_PL_C3/code/boundary_probe.py",
+      "bytes": 3723,
+      "sha256": "9bdb6a2046e63cb717fbd885688c80da9a114a4aba3747d341da781a42faa1cc"
+    },
+    {
+      "path": "MT_DS_PL_C3/code/boundary_transfer.py",
+      "bytes": 4212,
+      "sha256": "3fcbb3f61a5d27075ebd6856416a96579a69fe7a266530ab100e899e9895121b"
+    },
+    {
+      "path": "MT_DS_PL_C3/code/data.py",
+      "bytes": 5119,
+      "sha256": "39ac62969876ad545044a20c86745b8793a680f332116bd58b7a6a09d81084d4"
+    },
+    {
+      "path": "MT_DS_PL_C3/code/diagnostics.py",
+      "bytes": 5237,
+      "sha256": "7474ea6563b354f81f7746a0809a556fa966b9f40f18ec5f5552fbf6d385df32"
+    },
+    {
+      "path": "MT_DS_PL_C3/code/evaluate.py",
+      "bytes": 4442,
+      "sha256": "43a339a30756519a1a35e9d8e38310f30f82d7411c44d442441cbbba9c9b9749"
+    },
+    {
+      "path": "MT_DS_PL_C3/code/networks/__init__.py",
+      "bytes": 28,
+      "sha256": "85c7cedba3b4be93ff6b7f172a17c2bbc251de3477dcbd6dfadc7892eae3c946"
+    },
+    {
+      "path": "MT_DS_PL_C3/code/networks/vnet_ds.py",
+      "bytes": 3861,
+      "sha256": "bc206d48a0b9d5e78ab3b64df8557b41a8493165ca59b94643f4e0ca64f1d53d"
+    },
+    {
+      "path": "MT_DS_PL_C3/code/objectives.py",
+      "bytes": 1648,
+      "sha256": "a0e66a9ceaa4dcc71e86c38120438a88bf0356b3c578c3cf5665c67d3c1f5dfb"
+    },
+    {
+      "path": "MT_DS_PL_C3/code/provenance.py",
+      "bytes": 998,
+      "sha256": "67c743717e6e06cce02f578648f00816d151d578b0ba18b4fbdf759f30201cce"
+    },
+    {
+      "path": "MT_DS_PL_C3/code/test.py",
+      "bytes": 2294,
+      "sha256": "e1ac5ea472893e39d0620def62c918877262e138674bc264da6507d2333ef378"
+    },
+    {
+      "path": "MT_DS_PL_C3/code/train.py",
+      "bytes": 22747,
+      "sha256": "a9d563485ecb960be925e46eebc0df434fc03b4afa2f520ebd7fc825b83f1144"
+    },
+    {
+      "path": "MT_DS_PL_C3/queue_status.json",
+      "bytes": 270,
+      "sha256": "b58170a3bbf3100ef30662ba199677a5c090cf5c3c3a05425c7d1a814afa037d"
+    },
+    {
+      "path": "MT_DS_PL_C3/requirements.txt",
+      "bytes": 29,
+      "sha256": "e3581b215fd844ad3b4ed5e38097c6a03b187b4ec482495682cd465426466091"
+    },
+    {
+      "path": "MT_DS_PL_C3/scripts/launch_transfer.py",
+      "bytes": 6381,
+      "sha256": "1c804cf48aafb8fb009529f9746d3397de3c1e50c0e12ee45c3708af9f461373"
+    },
+    {
+      "path": "MT_DS_PL_C3/scripts/report.py",
+      "bytes": 6891,
+      "sha256": "2c8eb86ccda8f7618c7d07d2febad3972b8bf4af6cb2498a5e8236c290922ae6"
+    },
+    {
+      "path": "MT_DS_PL_C3/scripts/report_transfer.py",
+      "bytes": 6191,
+      "sha256": "94efc75fe13a4282e68b2c5105b7233eb9d125d6aaff784844e2a2c29548348b"
+    },
+    {
+      "path": "MT_DS_PL_C3/summary/transfer_report.json",
+      "bytes": 2909,
+      "sha256": "267750b94badeb8e016186371da620245568160f8c3da91315c178a95e5f596e"
+    },
+    {
+      "path": "MT_DS_PL_C3/summary/transfer_report.md",
+      "bytes": 812,
+      "sha256": "964af13cf7a3a9939ab9caa7826c464f449d1add3c6fd2b25425ba231161bf0f"
+    },
+    {
+      "path": "MT_DS_PL_C3/tests/acceptance.txt",
+      "bytes": 635,
+      "sha256": "717b4eedcf29e47ab24f386821b954555cd0e32d981c23a1745f36de1e4c9532"
+    },
+    {
+      "path": "MT_DS_PL_C3/tests/verify_transfer.py",
+      "bytes": 8545,
+      "sha256": "a7753d5e8756205e918c8e4025b302f0caf60cb94d9daaea34579adb03405ec4"
+    },
+    {
+      "path": "MT_DS_PL_C3_Weight015/README.md",
+      "bytes": 2782,
+      "sha256": "c7c03c4b0df4591fa59d90181faa89d3b57387eb2828f2aadc130b064c19f694"
+    },
+    {
+      "path": "MT_DS_PL_C3_Weight015/Results_transfer_weight_0p015/bottom_e4/seed_42/Pancreas_6l/best_metrics.json",
+      "bytes": 4379,
+      "sha256": "95e696977bcdddfad5d7b4564d783d02af30478bf9745dc1097bf622179bc02a"
+    },
+    {
+      "path": "MT_DS_PL_C3_Weight015/Results_transfer_weight_0p015/bottom_e4/seed_42/Pancreas_6l/config.json",
+      "bytes": 3799,
+      "sha256": "f06cfca51adaf33ba6bd61107ea2acba8e8fb345b17c4cc02d59f6379aec57cb"
+    },
+    {
+      "path": "MT_DS_PL_C3_Weight015/Results_transfer_weight_0p015/bottom_e4/seed_42/Pancreas_6l/test_metrics.json",
+      "bytes": 9069,
+      "sha256": "9a66c81d90a8677c6cbfe10bcdf55d0a6b5fe13a6362ba6f535fd1130495955a"
+    },
+    {
+      "path": "MT_DS_PL_C3_Weight015/Results_transfer_weight_0p015/cbcd_e4/seed_42/Pancreas_6l/best_metrics.json",
+      "bytes": 4367,
+      "sha256": "462d0394983254e158a00aacb9ee24d6918e6c838e314a0489cef3cc07fdbcd2"
+    },
+    {
+      "path": "MT_DS_PL_C3_Weight015/Results_transfer_weight_0p015/cbcd_e4/seed_42/Pancreas_6l/config.json",
+      "bytes": 3795,
+      "sha256": "a82b9d64a06b09ff40f1b29a0558c1e6dd690518de9c0665fbab003aaaf06f23"
+    },
+    {
+      "path": "MT_DS_PL_C3_Weight015/Results_transfer_weight_0p015/cbcd_e4/seed_42/Pancreas_6l/test_metrics.json",
+      "bytes": 9022,
+      "sha256": "be39dde5f3e1fab83bbf28693a2e0f94734f67c6ccf242b9548a0741a14516f5"
+    },
+    {
+      "path": "MT_DS_PL_C3_Weight015/Results_transfer_weight_0p015/random_e4/seed_42/Pancreas_6l/best_metrics.json",
+      "bytes": 4411,
+      "sha256": "f000f6e589e62996f995bdecdfaaa8fca6a90e0b622eebed1ee217cb69f7405c"
+    },
+    {
+      "path": "MT_DS_PL_C3_Weight015/Results_transfer_weight_0p015/random_e4/seed_42/Pancreas_6l/config.json",
+      "bytes": 3799,
+      "sha256": "4fcda31772e888f3a7701c589a9bd4fa8c0264805505950d00d9bc974eec6906"
+    },
+    {
+      "path": "MT_DS_PL_C3_Weight015/Results_transfer_weight_0p015/random_e4/seed_42/Pancreas_6l/test_metrics.json",
+      "bytes": 9121,
+      "sha256": "bcd47f42452808f48a23054948bade11fcb4c8a3a1cf0365ab5e80fbdb4ec5f3"
+    },
+    {
+      "path": "MT_DS_PL_C3_Weight015/Results_transfer_weight_0p015/sham_e4/seed_42/Pancreas_6l/best_metrics.json",
+      "bytes": 4374,
+      "sha256": "8728f2b78ea28e696970b52e772c2483c0e94205ddf9172393bf34b21a9508e1"
+    },
+    {
+      "path": "MT_DS_PL_C3_Weight015/Results_transfer_weight_0p015/sham_e4/seed_42/Pancreas_6l/config.json",
+      "bytes": 3795,
+      "sha256": "3a807cfb428403124d7c9fc98c840828220c469785d43b93b587027560ddc60d"
+    },
+    {
+      "path": "MT_DS_PL_C3_Weight015/Results_transfer_weight_0p015/sham_e4/seed_42/Pancreas_6l/test_metrics.json",
+      "bytes": 9037,
+      "sha256": "f6f26a24703cbb1648f08ed2515213437b74c3965958b8dc7bbe5ae30780e12f"
+    },
+    {
+      "path": "MT_DS_PL_C3_Weight015/launch_c3_weight015.py",
+      "bytes": 13337,
+      "sha256": "f4589589987dd73d9c990d1dc0195270081a1f728618fdefe8186469c0cb7886"
+    },
+    {
+      "path": "MT_DS_PL_C3_Weight015/queue_status.json",
+      "bytes": 269,
+      "sha256": "0fc30a68651673b5dfc6a40479040a1fc5aaf8d0ade12d3714fc6e089799b0da"
+    },
+    {
+      "path": "MT_DS_PL_C3_Weight015/summary/transfer_weight015_report.json",
+      "bytes": 6997,
+      "sha256": "3db3854603521830bb2eafd6909a490ea4cdd83b1a873776d37c912925264ddf"
+    },
+    {
+      "path": "MT_DS_PL_C3_Weight015/summary/transfer_weight015_report.md",
+      "bytes": 1714,
+      "sha256": "4d390d053ae6a5beb5c10febafad24bb7280ebe6ba61abe4ae1aa7770e394b43"
+    },
+    {
+      "path": "NEXT_EXPERIMENTS.md",
+      "bytes": 2010,
+      "sha256": "03028467a59239fe6cf4a858abe3b9cd6ad6abdcfb89a14012d45add9033e6a7"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2791,
+      "sha256": "cfa15e00ca0c16407cbfb3a61f594de33f381e77e0dff29113774e43ef0f849e"
+    },
+    {
+      "path": "TASK_STATE.md",
+      "bytes": 16067,
+      "sha256": "b4deaccb19d747a4ca43f2cfc7c3b59fefe4e8d55e0cd2283051d91235553a0b"
+    },
+    {
+      "path": "research_review/Baseline/MT_DS_DICE/CHANGES.md",
+      "bytes": 5678,
+      "sha256": "cfa5eb1f74157a28eef656ab8dd46da74d41d4a9df2ba80d7ca5ed73d1e89602"
+    },
+    {
+      "path": "research_review/Baseline/MT_DS_DICE/README.md",
+      "bytes": 4662,
+      "sha256": "80699a6c9f7aa03862537d1f0d55ebd3474a0c8ebeebcc90d174b5ef1d7cc7a9"
+    },
+    {
+      "path": "research_review/Baseline/MT_DS_DICE/Results_baseline_pl/seed_1337/LA_8l/best_metrics.json",
+      "bytes": 4570,
+      "sha256": "b678141cea740cca7d059062a2ccec100d74a908942a2ef66bdb39d2c3bbdbf5"
+    },
+    {
+      "path": "research_review/Baseline/MT_DS_DICE/Results_baseline_pl/seed_1337/LA_8l/config.json",
+      "bytes": 3066,
+      "sha256": "6dd4fad8c70b92c2a5726525951bfca85a35d92d50ab7a07b5ce588f38a648bc"
+    },
+    {
+      "path": "research_review/Baseline/MT_DS_DICE/Results_baseline_pl/seed_1337/LA_8l/test_metrics.json",
+      "bytes": 9478,
+      "sha256": "6c944471a789ad85040a62472fdba1a48659d71a5f22e27869ef352d87bbb7bf"
+    },
+    {
+      "path": "research_review/Baseline/MT_DS_DICE/Results_baseline_pl/seed_1337/LA_8l/validation_last5.json",
+      "bytes": 1076,
+      "sha256": "415f1cada07ee8d5875ab09c95b6197be2f7574c98bda7f0e3e345071c88ba2e"
+    },
+    {
+      "path": "research_review/Baseline/MT_DS_DICE/Results_baseline_pl/seed_1337/Pancreas_6l/best_metrics.json",
+      "bytes": 4438,
+      "sha256": "44c6b2ff98b2a3a152cf1ecf268b9b4f889811aae4e381c7cf9fbe1b87aa3ee4"
+    },
+    {
+      "path": "research_review/Baseline/MT_DS_DICE/Results_baseline_pl/seed_1337/Pancreas_6l/config.json",
+      "bytes": 1890,
+      "sha256": "eee628a8a3d0fc8d484f821f2fbc35026cc7f13c6252a9437724822e86932a9e"
+    },
+    {
+      "path": "research_review/Baseline/MT_DS_DICE/Results_baseline_pl/seed_1337/Pancreas_6l/test_metrics.json",
+      "bytes": 9140,
+      "sha256": "25c6232578aed84ac8caf0c7fe8a5c6c5182c0c709f5d4048fe5587aaec5ed5e"
+    },
+    {
+      "path": "research_review/Baseline/MT_DS_DICE/Results_baseline_pl/seed_1337/Pancreas_6l/validation_last5.json",
+      "bytes": 1079,
+      "sha256": "09dac035ca315ecd07478807eefa5d146d212f4ef61ac1a27e66405b5b9652f1"
+    },
+    {
+      "path": "research_review/Baseline/MT_DS_DICE/Results_baseline_pl/seed_42/LA_8l/best_metrics.json",
+      "bytes": 4625,
+      "sha256": "cd6be42bb59ddf33f0464caaf31b778a279f53adc4bdf4fc1de79f4ddf8eb722"
+    },
+    {
+      "path": "research_review/Baseline/MT_DS_DICE/Results_baseline_pl/seed_42/LA_8l/config.json",
+      "bytes": 3062,
+      "sha256": "9e36c5633e7b5c304a77515cb2b4b2ff64981dd0eed83830f04acf4ca4af6d94"
+    },
+    {
+      "path": "research_review/Baseline/MT_DS_DICE/Results_baseline_pl/seed_42/LA_8l/test_metrics.json",
+      "bytes": 9528,
+      "sha256": "3e1d8ae838c8cde7a3839fbbf5aa985b059d36638f9ab6ac356a67a017fd3c5f"
+    },
+    {
+      "path": "research_review/Baseline/MT_DS_DICE/Results_baseline_pl/seed_42/LA_8l/validation_last5.json",
+      "bytes": 1078,
+      "sha256": "94c6637aff3e5022dc5b589732a85487f84093a8bb027106d0cf375122991362"
+    },
+    {
+      "path": "research_review/Baseline/MT_DS_DICE/Results_baseline_pl/seed_42/Pancreas_6l/best_metrics.json",
+      "bytes": 4398,
+      "sha256": "6cbc7e41f9cd3b4804e63ce5e9334b950c51ac08d7163ea695ff8fae84f6290b"
+    },
+    {
+      "path": "research_review/Baseline/MT_DS_DICE/Results_baseline_pl/seed_42/Pancreas_6l/config.json",
+      "bytes": 1886,
+      "sha256": "bc7b0793eabcdcf4a2eef639ea96eaa565f9214bcf005a455e0ef2a610f13961"
+    },
+    {
+      "path": "research_review/Baseline/MT_DS_DICE/Results_baseline_pl/seed_42/Pancreas_6l/test_metrics.json",
+      "bytes": 9074,
+      "sha256": "be03e587f4778d5952b37acbe30e1315ad8e1fd7a723bbdeffe3a3dfad82a232"
+    },
+    {
+      "path": "research_review/Baseline/MT_DS_DICE/Results_baseline_pl/seed_42/Pancreas_6l/validation_last5.json",
+      "bytes": 1074,
+      "sha256": "c84de461aeb6e975a9ecf78ed4e1dcced6e48fea758d3642d91ed73af261c439"
+    },
+    {
+      "path": "research_review/Baseline/MT_DS_DICE/Results_baseline_pl/seed_500/LA_8l/best_metrics.json",
+      "bytes": 4654,
+      "sha256": "1798938e0176ddb1e02bb134d5464f53df1e800eb8849d1f599442efa67a0ce1"
+    },
+    {
+      "path": "research_review/Baseline/MT_DS_DICE/Results_baseline_pl/seed_500/LA_8l/config.json",
+      "bytes": 3064,
+      "sha256": "17b7fedeaf3df1af63e05c5f7916761ec433d1354ada4f52b50d2d6d57071aa6"
+    },
+    {
+      "path": "research_review/Baseline/MT_DS_DICE/Results_baseline_pl/seed_500/LA_8l/test_metrics.json",
+      "bytes": 9601,
+      "sha256": "86be5b0fc0ac178c774e8bb2fc6a15ed0b323ede1aa57cc7ef1de8f728ea4e3e"
+    },
+    {
+      "path": "research_review/Baseline/MT_DS_DICE/Results_baseline_pl/seed_500/LA_8l/validation_last5.json",
+      "bytes": 1073,
+      "sha256": "d2c5d33cd319cc810bc0205d8f11781baa718fb3c02cb54657cfb40805f73e06"
+    },
+    {
+      "path": "research_review/Baseline/MT_DS_DICE/Results_baseline_pl/seed_500/Pancreas_6l/best_metrics.json",
+      "bytes": 4392,
+      "sha256": "63a59575333e6f911e870a6e1ecfcc3174341e0e379f22c5f7394b6ea864b7fa"
+    },
+    {
+      "path": "research_review/Baseline/MT_DS_DICE/Results_baseline_pl/seed_500/Pancreas_6l/config.json",
+      "bytes": 1888,
+      "sha256": "d9aba1759d68159679641dc4b1d749315acb381e79b6f9f7b7416ac7ba26c7c4"
+    },
+    {
+      "path": "research_review/Baseline/MT_DS_DICE/Results_baseline_pl/seed_500/Pancreas_6l/test_metrics.json",
+      "bytes": 9073,
+      "sha256": "d0f038ccaa3071c1d256d22666863ed34573b1c1e86d064f51b0c9853038d5cf"
+    },
+    {
+      "path": "research_review/Baseline/MT_DS_DICE/Results_baseline_pl/seed_500/Pancreas_6l/validation_last5.json",
+      "bytes": 1077,
+      "sha256": "cbb8fec18b5522896a3d9b62bc7f26754a27f208b2d275d587379589a1123d34"
+    },
+    {
+      "path": "research_review/Baseline/MT_DS_DICE/code/data.py",
+      "bytes": 5119,
+      "sha256": "39ac62969876ad545044a20c86745b8793a680f332116bd58b7a6a09d81084d4"
+    },
+    {
+      "path": "research_review/Baseline/MT_DS_DICE/code/diagnostics.py",
+      "bytes": 5237,
+      "sha256": "7474ea6563b354f81f7746a0809a556fa966b9f40f18ec5f5552fbf6d385df32"
+    },
+    {
+      "path": "research_review/Baseline/MT_DS_DICE/code/evaluate.py",
+      "bytes": 4442,
+      "sha256": "43a339a30756519a1a35e9d8e38310f30f82d7411c44d442441cbbba9c9b9749"
+    },
+    {
+      "path": "research_review/Baseline/MT_DS_DICE/code/networks/__init__.py",
+      "bytes": 28,
+      "sha256": "85c7cedba3b4be93ff6b7f172a17c2bbc251de3477dcbd6dfadc7892eae3c946"
+    },
+    {
+      "path": "research_review/Baseline/MT_DS_DICE/code/networks/vnet_ds.py",
+      "bytes": 3385,
+      "sha256": "e1a657b0cb1bc3b539872d1ddce0abffe7b33a36571070f27daa8afc1eb92b7a"
+    },
+    {
+      "path": "research_review/Baseline/MT_DS_DICE/code/objectives.py",
+      "bytes": 1648,
+      "sha256": "a0e66a9ceaa4dcc71e86c38120438a88bf0356b3c578c3cf5665c67d3c1f5dfb"
+    },
+    {
+      "path": "research_review/Baseline/MT_DS_DICE/code/test.py",
+      "bytes": 2294,
+      "sha256": "e1ac5ea472893e39d0620def62c918877262e138674bc264da6507d2333ef378"
+    },
+    {
+      "path": "research_review/Baseline/MT_DS_DICE/code/train.py",
+      "bytes": 13850,
+      "sha256": "6823012ab7dde440b3a6afe02820d9d25cdf0dbfa4ecb1f71fbd2564ef20d89d"
+    },
+    {
+      "path": "research_review/Baseline/MT_DS_DICE/requirements.txt",
+      "bytes": 29,
+      "sha256": "e3581b215fd844ad3b4ed5e38097c6a03b187b4ec482495682cd465426466091"
+    },
+    {
+      "path": "research_review/README.md",
+      "bytes": 1319,
+      "sha256": "837200880c66078b1f73e6578b2b01aa83190e2572b30c349f006da266ff3e1f"
+    },
+    {
+      "path": "research_review/README_全部实验总结.md",
+      "bytes": 92933,
+      "sha256": "79b75be1a3dd3b824dd2bc6c45147eb5b94c749ffb017cd7f1553075794000cb"
+    },
+    {
+      "path": "research_review/summary/all_configurations.csv",
+      "bytes": 4102,
+      "sha256": "19f75f88d135f26b12c49e5d4544b709622820a04b55d94b860fdce60c81bca9"
+    },
+    {
+      "path": "research_review/summary/all_configurations.json",
+      "bytes": 12075,
+      "sha256": "6e03a5130bb74a64273baa6732728c082325e2821ea5e2a2fdd05874fafcd0a5"
+    },
+    {
+      "path": "research_review/summary/all_configurations.md",
+      "bytes": 3436,
+      "sha256": "9e460b2e0cb171f035c4282b670303a1be11236af6030d009b188d83851a626d"
+    },
+    {
+      "path": "research_review/summary/all_runs.json",
+      "bytes": 86610,
+      "sha256": "87872b1c0c21d74d279282c76376e779583c7a857482ff2157c4fa9cca193590"
+    },
+    {
+      "path": "research_review/summary/training_boundary_diagnostics.csv",
+      "bytes": 30187,
+      "sha256": "239a33b95ca04aa733250c8f6bb454298ae0d7014822dc2158052fdc754e5c26"
+    },
+    {
+      "path": "tools/summarize_light_results.py",
+      "bytes": 1835,
+      "sha256": "dd98e593bd84551ec68a8a0f73acf24ee6ead6f97c70a3ca69f50f51c7545391"
+    },
+    {
+      "path": "tools/validate_light_repo.py",
+      "bytes": 2252,
+      "sha256": "999b3f61912a463df9332a6f3abb274239349c6f876267fc7815f1b86e82aa5b"
+    }
+  ],
+  "omitted": [
+    "checkpoints",
+    "raw iteration CSV/JSONL/logs",
+    "duplicate source snapshots",
+    "OOM archives",
+    "ZIP files"
+  ],
+  "original_github_commit": "c3b6cc57bab6c4bee7a4a1a4ccd861ae5b2bf2ba"
+}

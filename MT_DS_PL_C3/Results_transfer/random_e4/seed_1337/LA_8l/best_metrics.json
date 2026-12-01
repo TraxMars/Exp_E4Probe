@@ -1,0 +1,176 @@
+{
+  "split": "test",
+  "cases": 20,
+  "empty_prediction_cases": 0,
+  "dice": 0.8926635049576472,
+  "dice_std": 0.029352066269661796,
+  "jc": 0.807381839082043,
+  "jc_std": 0.04702693213620289,
+  "hd95": 7.4588722291189296,
+  "hd95_std": 2.83287506436293,
+  "asd": 1.8393131499968098,
+  "asd_std": 0.7013150858085409,
+  "per_case": [
+    {
+      "case": "UPT6DX9IQY9JAZ7HJKA7",
+      "dice": 0.8646600857271669,
+      "jc": 0.7615869704369266,
+      "hd95": 7.615773105863909,
+      "asd": 2.2842030447776627,
+      "empty_prediction": false
+    },
+    {
+      "case": "UTBUJIWZMKP64E3N73YC",
+      "dice": 0.8888823024971646,
+      "jc": 0.799989330108655,
+      "hd95": 8.602325267042627,
+      "asd": 1.6436540651227831,
+      "empty_prediction": false
+    },
+    {
+      "case": "ULHWPWKKLTE921LQLH1P",
+      "dice": 0.8929187203756633,
+      "jc": 0.8065520904469231,
+      "hd95": 9.433981132056603,
+      "asd": 1.1741792830865587,
+      "empty_prediction": false
+    },
+    {
+      "case": "V0MZOWJ6MU3RMRCV9EXR",
+      "dice": 0.9131317069712624,
+      "jc": 0.8401493656850275,
+      "hd95": 4.898979485566356,
+      "asd": 1.177340594964779,
+      "empty_prediction": false
+    },
+    {
+      "case": "VDOF02M8ZHEAADFMS6NP",
+      "dice": 0.8991585116269621,
+      "jc": 0.8167919915117405,
+      "hd95": 6.164414002968976,
+      "asd": 1.788378427710139,
+      "empty_prediction": false
+    },
+    {
+      "case": "VG4C826RAAKVMV9BQLVD",
+      "dice": 0.8518038837602877,
+      "jc": 0.7418627111803033,
+      "hd95": 9.433981132056603,
+      "asd": 2.7931460870847817,
+      "empty_prediction": false
+    },
+    {
+      "case": "VIXBEFTNVHZWKAKURJBN",
+      "dice": 0.921300744338278,
+      "jc": 0.8540848985504409,
+      "hd95": 4.0,
+      "asd": 1.3251805022370464,
+      "empty_prediction": false
+    },
+    {
+      "case": "VQ2L3WM8KEVF6L44E6G9",
+      "dice": 0.8226018919416014,
+      "jc": 0.6986607896781166,
+      "hd95": 11.863796456828245,
+      "asd": 2.059915944983754,
+      "empty_prediction": false
+    },
+    {
+      "case": "WBG9WYZ1B25WDT5WAT8T",
+      "dice": 0.9133360692490672,
+      "jc": 0.8404954313868792,
+      "hd95": 7.0710678118654755,
+      "asd": 2.4895080201314452,
+      "empty_prediction": false
+    },
+    {
+      "case": "WMDG2EFA6L2SNDZXIRU0",
+      "dice": 0.9264314035607982,
+      "jc": 0.8629456996353785,
+      "hd95": 3.605551275463989,
+      "asd": 1.2896708038363975,
+      "empty_prediction": false
+    },
+    {
+      "case": "WNPKE0W404QE9AELX1LR",
+      "dice": 0.8491038059644573,
+      "jc": 0.7377761872572799,
+      "hd95": 8.602325267042627,
+      "asd": 2.388047467151287,
+      "empty_prediction": false
+    },
+    {
+      "case": "WSJB9P4JCXUVHBOYFVWL",
+      "dice": 0.8646168616566249,
+      "jc": 0.7615199067674878,
+      "hd95": 10.651265410418011,
+      "asd": 2.267148406571371,
+      "empty_prediction": false
+    },
+    {
+      "case": "WW8F5CO4S4K5IM5Z7EXX",
+      "dice": 0.9059307563652045,
+      "jc": 0.8280378610730855,
+      "hd95": 7.211102550927978,
+      "asd": 1.1449884598784212,
+      "empty_prediction": false
+    },
+    {
+      "case": "X18LU5AOBNNDMLTA0JZL",
+      "dice": 0.9143455026639087,
+      "jc": 0.8422067102448066,
+      "hd95": 4.242640687119285,
+      "asd": 1.1232776264135937,
+      "empty_prediction": false
+    },
+    {
+      "case": "XYDLYJ5CS19FDBVLJIPI",
+      "dice": 0.9295370133281242,
+      "jc": 0.8683504473313014,
+      "hd95": 4.358898943540674,
+      "asd": 1.0764776188423886,
+      "empty_prediction": false
+    },
+    {
+      "case": "Y7ZU0B2APPF54WG6PDMF",
+      "dice": 0.9155981694147822,
+      "jc": 0.8443347692622968,
+      "hd95": 4.123105625617661,
+      "asd": 1.5037562217265317,
+      "empty_prediction": false
+    },
+    {
+      "case": "YDKD1HVHSME6NVMA8I39",
+      "dice": 0.8644035511533059,
+      "jc": 0.7611890227652524,
+      "hd95": 14.071247279470288,
+      "asd": 3.9453418084811918,
+      "empty_prediction": false
+    },
+    {
+      "case": "Z9GMG63CJLL0VW893BB1",
+      "dice": 0.8934060698206036,
+      "jc": 0.8073477049307222,
+      "hd95": 5.196152422706632,
+      "asd": 1.7507967601373555,
+      "empty_prediction": false
+    },
+    {
+      "case": "ZIJLJAVQV3FJ6JSQOH1E",
+      "dice": 0.9235829610501068,
+      "jc": 0.8580159247117783,
+      "hd95": 8.54400374531753,
+      "asd": 1.5102147991606014,
+      "empty_prediction": false
+    },
+    {
+      "case": "ZQPMJ4XEC5A4BISD45P1",
+      "dice": 0.8985200876875724,
+      "jc": 0.8157389686764556,
+      "hd95": 9.486832980505138,
+      "asd": 2.051037057638105,
+      "empty_prediction": false
+    }
+  ],
+  "iteration": 15000
+}
